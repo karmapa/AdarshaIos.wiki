@@ -1,38 +1,39 @@
-全文檢索除了單純的輸入關鍵字句以外，還可以用下列三種Wildcard規則
-Wildcards: ? \* 
-(1) ? match single unknown syllable:
+全文檢索除了單純的輸入關鍵字句以外，還可以用下列三種 Wildcard 規則
+ 
+* Wildcards: ? \* 
+ - (1) ? match single unknown syllable:
 e.g: bde ? snying 1 syllable in between
 e.g: མི་2?་པ 2 syllables in between
 最多 9? (前後藏文音節字串中間夾9個音節) ，超過 9? 例如 མི་10?་པ，就不能搜尋。 
 
-(2) \* match a range of unknown syllables:
+ - (2) \* match a range of unknown syllables:
 e.g: mi 5\* pa 1 to 5 syllables in between
 e.g: རབ་9\*་དཀའ 1 to 9 syllables in between
 最多 9\* (前後藏文音節字串中間夾1-9個音節) ，超過 9\* 例如 མི་10\*་པ，就不能搜尋。
 
-(3) Word separator:/ or ། (shad) 
+ - (3) Word separator:/ or ། (shad) 
 e.g: bde/snying
 e.g: རབ།དཀའ
-bde/snying 表示會 match到 bde音節字串 和 snying音節字串。
+bde/snying 表示會 match 到 bde 音節字串 和 snying 音節字串。
 第三個規則最多搜尋兩個，輸入三個以上就不能搜尋，例如 bde/snying/gyas 就不能搜尋。
 
-ps. 藏文音節(Tibetan syllable)
-藏文音節用 ་ (tsheg)分隔，例如 བི་ན་ཡ་བསྟུ 可分成四個音節(syllable)，
+ps. 藏文音節 ( Tibetan syllable )
+藏文音節用 ་ ( tsheg ) 分隔，例如 བི་ན་ཡ་བསྟུ 可分成四個音節 ( syllable )，
 Wylie 轉寫法就是用英文字符表示藏文的方法，
-藏文的 ་ (tsheg)，在Wylie轉寫法中，用 空白鍵 表示。
+藏文的 ་ ( tsheg )，在 Wylie 轉寫法中，用 空白鍵 表示。
 
-Wildcard搜尋的三種規則，以下舉例說明：
-(1)使用 རབ་?་ཐོབ 當關鍵字，會找到 རབ 和 ཐོབ 中間有 1 個藏文音節的音節字串，如 རབ་བྱུང་ཐོབ་
+Wildcard 搜尋的三種規則，以下舉例說明：
+ 1. 使用 རབ་?་ཐོབ 當關鍵字，會找到 རབ 和 ཐོབ 中間有 1 個藏文音節的音節字串，如 རབ་བྱུང་ཐོབ་
 ![54 1](https://cloud.githubusercontent.com/assets/13195099/11760608/2e36e90c-a0dc-11e5-93ba-9b17ea51fd36.jpg)
 
 使用 རབ་9?་དཀའ 當關鍵字，會找到 རབ 和 དཀའ 中間有 9 個藏文音節的音節字串，
 如 རབ་བྱུང་ཐོབ་ནས་ཡུལ་སྤྱད་དག་གིས་དགའ་ཐོབ་དཀའ
 ![54 2](https://cloud.githubusercontent.com/assets/13195099/11760612/58134658-a0dc-11e5-8b8b-f4c768206098.jpg)
 
-(2)使用 མི་3\*་པ 當關鍵字，會找到 མི 和 པ 中間夾 1至3 個藏文音節的音節字串，
-例如match到 མི་ན་པ (中間夾一個音節)，མི་ན་ཡ་པ (中間夾兩個音節)，མི་ན་ན་ཡ་པ(中間夾三個音節)
+ 2. 使用 མི་3\*་པ 當關鍵字，會找到 མི 和 པ 中間夾 1 至 3 個藏文音節的音節字串，
+例如 match 到 མི་ན་པ ( 中間夾一個音節 )，མི་ན་ཡ་པ ( 中間夾兩個音節 )，མི་ན་ན་ཡ་པ ( 中間夾三個音節 )
 
-使用 རབ་9\*་དཀའ 當關鍵字，會match 到 རབ 和 དཀའ 中間夾 1至9 個藏文音節的音節字串，
+使用 རབ་9\*་དཀའ 當關鍵字，會match 到 རབ 和 དཀའ 中間夾 1 至 9 個藏文音節的音節字串，
 例如 
 རབ་བྱུང་དཀའ (中間1個音節)
 རབ་བྱུང་ཐོབ་དཀའ(中間2個音節)
@@ -49,15 +50,9 @@ Wildcard搜尋的三種規則，以下舉例說明：
 點選左圖的1.1b，進入右圖經文閱覽模式，1.1b 段落中符合 རབ་9\*་དཀའ 的都要標紅(中間夾1至9個音節)
 ![54 4](https://cloud.githubusercontent.com/assets/13195099/11760629/ccf51104-a0dc-11e5-831b-1e23998a3c9d.JPG)
 
-   
-
- (3)使用 རབ།དཀའ 當關鍵字，會match到  རབ 音節和 དཀའ 音節，例如 ཐོབ་དཀའ་ཐོབ ，ཐོབ་རབ་ཐོབ ，བ་རབ་ན་ན་ཡ་དཀའ་ན
+ 3. 使用 རབ།དཀའ 當關鍵字，會 match 到  རབ 音節和 དཀའ 音節，例如 ཐོབ་དཀའ་ཐོབ ，ཐོབ་རབ་ཐོབ ，བ་རབ་ན་ན་ཡ་དཀའ་ན
 
 以下圖為例， རབ།དཀའ 在1.1b 段落第一個 match 到的是 རབ ，
-在1.2a 段落第一個match到的也是 རབ་，但是後面剛好也有一個དཀའ可顯示，
-點選左圖的1.1b，進入右圖經文閱覽模式，1.1b 段落中 རབ和དཀའ 都要標紅
+在 1.2a 段落第一個 match 到的也是 རབ་，但是後面剛好也有一個 དཀའ 可顯示，
+點選左圖的1.1b，進入右圖經文閱覽模式，1.1b 段落中 རབ 和 དཀའ 都要標紅
 ![70 6](https://cloud.githubusercontent.com/assets/13195099/11760671/4a19bb5c-a0de-11e5-9cad-b375e9ea0137.jpg)
-
-
-
-
