@@ -1,6 +1,6 @@
 全文檢索除了單純的輸入關鍵字句以外，還可以用下列三種 Wildcard 規則
  
-* Wildcards: \. \* 
+* Wildcards: \. \* /
  - (1) \. match single unknown syllable:
 e.g: bde \. snying 1 syllable in between
 e.g: མི་.2་པ 2 syllables in between
