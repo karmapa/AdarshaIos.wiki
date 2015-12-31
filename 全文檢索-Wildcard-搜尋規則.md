@@ -1,24 +1,24 @@
 全文檢索除了單純的輸入關鍵字句以外，還可以用下列三種 Wildcard 規則
  
 * Wildcards: . \* /
- - (1) . match single unknown syllable:
-e.g: bde.snying
-1 syllable in between
-e.g: མི.2པ
-2 syllables in between
+ - (1) . match single unknown syllable:  
+e.g: bde.snying  
+1 syllable in between  
+e.g: མི.2པ  
+2 syllables in between  
 最多 .9 (前後藏文音節字串中間夾9個音節) ，超過 .9 例如 མི.10པ，就不能搜尋。 
 
- - (2) \* match a range of unknown syllables:
-e.g: mi \*5 pa
-1 to 5 syllables in between
-e.g: རབ\*9དཀའ
-1 to 9 syllables in between
+ - (2) \* match a range of unknown syllables:  
+e.g: mi \*5 pa  
+1 to 5 syllables in between  
+e.g: རབ\*9དཀའ  
+1 to 9 syllables in between  
 最多 \*9 (前後藏文音節字串中間夾1-9個音節) ，超過 \*9 例如 མི\*10པ，就不能搜尋。
 
- - (3) Word separator:/ or ། (shad) 
-e.g: bde/snying
-e.g: རབ།དཀའ
-bde/snying 表示會 match 到 bde 音節字串 和 snying 音節字串。
+ - (3) Word separator:/ or ། (shad)   
+e.g: bde/snying  
+e.g: རབ།དཀའ  
+bde/snying 表示會 match 到 bde 音節字串 和 snying 音節字串。  
 第三個規則最多搜尋兩個，輸入三個以上就不能搜尋，例如 bde/snying/gyas 就不能搜尋。
 
 ps. 藏文音節 ( Tibetan syllable )
