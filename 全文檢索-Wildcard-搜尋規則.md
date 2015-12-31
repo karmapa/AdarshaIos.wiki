@@ -9,7 +9,7 @@ e.g: མི.2པ
 最多 .9 (前後藏文音節字串中間夾9個音節) ，超過 .9 例如 མི.10པ，就不能搜尋。 
 
  - (2) \* match a range of unknown syllables:  
-e.g: mi \*5 pa  
+e.g: mi\*5pa  
 1 to 5 syllables in between  
 e.g: རབ\*9དཀའ  
 1 to 9 syllables in between  
