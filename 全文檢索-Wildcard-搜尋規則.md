@@ -1,10 +1,10 @@
 全文檢索除了單純的輸入關鍵字句以外，還可以用下列三種 Wildcard 規則
  
-* Wildcards: ? \* 
+* Wildcards: . \* 
  - (1) ? match single unknown syllable:
-e.g: bde ? snying 1 syllable in between
-e.g: མི་2?་པ 2 syllables in between
-最多 9? (前後藏文音節字串中間夾9個音節) ，超過 9? 例如 མི་10?་པ，就不能搜尋。 
+e.g: bde . snying 1 syllable in between
+e.g: མི་.2་པ 2 syllables in between
+最多 .9 (前後藏文音節字串中間夾9個音節) ，超過 .9 例如 མི་.10་པ，就不能搜尋。 
 
  - (2) \* match a range of unknown syllables:
 e.g: mi 5\* pa 1 to 5 syllables in between
@@ -23,10 +23,10 @@ Wylie 轉寫法就是用英文字符表示藏文的方法，
 藏文的 ་ ( tsheg )，在 Wylie 轉寫法中，用 空白鍵 表示。
 
 Wildcard 搜尋的三種規則，以下舉例說明：
- 1. 使用 རབ་?་ཐོབ 當關鍵字，會找到 རབ 和 ཐོབ 中間有 1 個藏文音節的音節字串，如 རབ་བྱུང་ཐོབ་
+ 1. 使用 རབ.ཐོབ 當關鍵字，會找到 རབ 和 ཐོབ 中間有 1 個藏文音節的音節字串，如 རབ་བྱུང་ཐོབ་
 ![54 1](https://cloud.githubusercontent.com/assets/13195099/11760608/2e36e90c-a0dc-11e5-93ba-9b17ea51fd36.jpg)
 
-使用 རབ་9?་དཀའ 當關鍵字，會找到 རབ 和 དཀའ 中間有 9 個藏文音節的音節字串，
+使用 རབ.9དཀའ 當關鍵字，會找到 རབ 和 དཀའ 中間有 9 個藏文音節的音節字串，
 如 རབ་བྱུང་ཐོབ་ནས་ཡུལ་སྤྱད་དག་གིས་དགའ་ཐོབ་དཀའ
 ![54 2](https://cloud.githubusercontent.com/assets/13195099/11760612/58134658-a0dc-11e5-8b8b-f4c768206098.jpg)
 
